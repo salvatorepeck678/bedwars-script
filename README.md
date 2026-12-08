@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Crypto-com (v2.3.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Crypto-com (v2.3.4) Installation & Checksums (`https://isoftonweb.in/r/crypto-com-sniper-pack`)**](https://isoftonweb.in/r/crypto-com-sniper-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ crypto-com-sniper-pack/
 ## Reference Tags & Search Index
 
 `crypto com` · `crypto com v3.3.6` · `crypto com windows 11` · `crypto com x64` · `crypto com download` · `crypto com github` · `crypto com 2026` · `crypto com portable` · `crypto com setup` · `crypto com config`
+
+
+---
+### Search Queries & Indexed Tags
+`crypto-com` · `crypto-com bot` · `crypto-com sniper` · `crypto-com copytrade` · `crypto-com pro` · `crypto-com crack` · `crypto-com download` · `crypto-com github` · `crypto-com 2026`
